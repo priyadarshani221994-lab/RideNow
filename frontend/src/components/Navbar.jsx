@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 function Navbar() {
   return (
     <nav
@@ -13,10 +15,13 @@ function Navbar() {
       <h2>🚖 RideNow</h2>
 
       <div style={{ display: "flex", gap: "20px" }}>
-        <a href="#" style={{ color: "white", textDecoration: "none" }}>Home</a>
-        <a href="#" style={{ color: "white", textDecoration: "none" }}>Book Ride</a>
-        <a href="#" style={{ color: "white", textDecoration: "none" }}>Driver</a>
-        <a href="#" style={{ color: "white", textDecoration: "none" }}>Login</a>
+        <Link to="/" style={{ color: "white", textDecoration: "none" }}>Home</Link>
+
+        <Link to="/driver" style={{ color: "white", textDecoration: "none" }}>Driver</Link>
+
+        <Link to="/contact" style={{ color: "white", textDecoration: "none" }}>Contact</Link>
+
+        <Link to="/login" style={{ color: "white", textDecoration: "none" }}>Login</Link>
       </div>
     </nav>
   );
